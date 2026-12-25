@@ -6,6 +6,8 @@ An interactive prototype of a climate insurance app for drivers in Bangkok. It w
 
 Made as an entry for Thaivivat Innovation Camp 5.
 
+**[Try the live demo](https://smartflood-climate-care.vercel.app)**
+
 ![The app in a phone frame beside the simulation control panel](docs/images/overview.png)
 
 > **This is a prototype.** Rain, dust, GPS, parking spaces, prices and payouts are all simulated in the browser. There is no backend, no trained AI model, no smart contract and no real payment. It is a student concept, not an official Thaivivat Insurance product.
