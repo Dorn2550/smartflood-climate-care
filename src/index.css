@@ -1,0 +1,163 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body,
+html {
+  margin: 0;
+  background: #0b4a2b;
+  font-family:
+    IBM Plex Sans Thai,
+    Noto Sans Thai,
+    Sukhumvit Set,
+    system-ui,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #ffb800;
+  outline-offset: 2px;
+}
+@keyframes rainfall {
+  0% {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(14px);
+  }
+}
+.rainfall {
+  animation: rainfall 0.35s linear infinite;
+}
+@keyframes ripple {
+  0% {
+    r: 8;
+    opacity: 0.9;
+  }
+  to {
+    r: 46;
+    opacity: 0;
+  }
+}
+.ripple {
+  animation: ripple 2.4s ease-out infinite;
+}
+@keyframes pulse2 {
+  0% {
+    r: 15;
+    opacity: 0.5;
+  }
+  to {
+    r: 32;
+    opacity: 0;
+  }
+}
+.pulse {
+  animation: pulse2 1.6s ease-out infinite;
+}
+@keyframes drift {
+  0%,
+  to {
+    transform: translate(0);
+  }
+  50% {
+    transform: translate(30px, 12px);
+  }
+}
+.drift {
+  animation: drift 9s ease-in-out infinite;
+}
+.drift2 {
+  animation: drift 11s ease-in-out infinite reverse;
+}
+@keyframes dash {
+  to {
+    stroke-dashoffset: -18;
+  }
+}
+.dash {
+  animation: dash 0.8s linear infinite;
+}
+@keyframes drop {
+  0% {
+    transform: translateY(-16px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+.notif {
+  animation: drop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+}
+.toast {
+  animation: drop 0.3s ease-out;
+}
+@keyframes up {
+  0% {
+    transform: translateY(40px);
+    opacity: 0.4;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+.sheet {
+  animation: up 0.28s ease-out;
+}
+input.sim {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  height: 32px;
+  background: transparent;
+}
+input.sim::-webkit-slider-runnable-track {
+  height: 8px;
+  border-radius: 8px;
+  background: linear-gradient(
+    90deg,
+    #ffb800 var(--p),
+    hsla(0, 0%, 100%, 0.18) var(--p)
+  );
+}
+input.sim::-moz-range-track {
+  height: 8px;
+  border-radius: 8px;
+  background: linear-gradient(
+    90deg,
+    #ffb800 var(--p),
+    hsla(0, 0%, 100%, 0.18) var(--p)
+  );
+}
+input.sim::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #fff;
+  margin-top: -8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+input.sim::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  :after,
+  :before {
+    animation: none !important;
+    transition: none !important;
+  }
+}
